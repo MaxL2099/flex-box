@@ -1,0 +1,71 @@
+body * {
+    font-family: "Century Gothic", helvetica, arial, sans-serif;
+    border-radius: 10px;
+    color: white;
+    margin: 1px;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+}
+
+header {
+    background-color: dodgerblue;
+    flex:2;
+    display: grid;
+    place-items: center;
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: row;
+    flex:15;
+}
+
+.wrapper nav {
+    background-color: orange;
+    flex:1;
+    font-size: 1.1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 0.5rem;
+}
+
+.wrapper nav a{
+    text-decoration: none;
+    padding-inline: 1rem;
+    margin-inline: 1rem;
+    padding-bottom: 0.5rem;
+    padding-top: 0.5rem;
+    border-radius: 0;
+    border-bottom: 1px solid rgb(255, 187, 0);
+}
+
+
+.wrapper div {
+    background-color: hotpink;
+    flex:5;
+}
+
+.wrapper div h2 {
+    margin: 1.5rem;
+    margin-left: 0.8rem;
+}
+
+.wrapper div p {
+    margin-inline: 3rem;
+    margin-bottom: 2rem;
+}
+
+footer {
+    background-color: olivedrab;
+
+    font-size: 1.1rem;
+    flex: 1;
+    display: grid;
+    place-items: center;
+}
